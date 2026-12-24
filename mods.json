@@ -11,6 +11,16 @@
       "category": "Cars",
       "dateAdded": "2026-12-24T00:00:00+01:00",
       "description": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "name": "bbbbbbbbb",
+      "creator": "bbbbb",
+      "imageUrl": "https://raw.githubusercontent.com/alg04000/ModBeamNG-Data/main/images/2ac8741c930b4161b6d744b3d11ee463.png",
+      "downloadUrl": "https://chatgpt.com/c/6b2d60f6-7cf8-83ea-b943-9fcf1941cae8",
+      "version": "0.42",
+      "category": "Cars",
+      "dateAdded": "2026-12-24T00:00:00+01:00",
+      "description": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
     }
   ]
 }
