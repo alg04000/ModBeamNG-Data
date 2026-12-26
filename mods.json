@@ -1,5 +1,17 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-24",
-  "mods": []
+  "lastUpdated": "2026-12-26",
+  "mods": [
+    {
+      "name": "test1",
+      "creator": "me",
+      "imageUrl": "https://raw.githubusercontent.com/alg04000/ModBeamNG-Data/main/images/4245e89b06dd453f89e4128d8a635972.png",
+      "downloadUrl": "https://modsfire.com/YdXJhXLsyo98AeC",
+      "version": "0.42",
+      "category": "Cars",
+      "dateAdded": "2026-12-26T00:00:00+01:00",
+      "description": "",
+      "isFeatured": false
+    }
+  ]
 }
