@@ -1,5 +1,17 @@
 {
   "version": 1,
   "lastUpdated": "2026-12-26",
-  "mods": []
+  "mods": [
+    {
+      "name": "Citroen Saxo",
+      "creator": "BeamNG.Drive",
+      "imageUrl": "https://raw.githubusercontent.com/alg04000/ModBeamNG-Data/main/images/85739d36e1514be5ba7f0d680c794d56.png",
+      "downloadUrl": "https://modsfire.com/GG90162Gb4zQf5N",
+      "version": "0.39",
+      "category": "Cars",
+      "dateAdded": "2026-12-26T00:00:00+01:00",
+      "description": "Features:\r\n- Youth-oriented sporty car with an aggressive and dynamic design.\r\n- Includes detailed and fully drivable Citro\u00EBn Saxo MK1 and MK2 models.\r\n- Authentic exterior and interior design inspired by the original cars.\r\n- Suitable for players who enjoy lightweight, sporty hatchbacks.\r\n\r\nInstallation Instructions:\r\nDownload the mod and do not extract it. Then open the game and do not click on \u201CLaunch.\u201D Click on \u201CManage User Folder,\u201D then click on \u201COpen User Folder,\u201D then open the \u201CMods\u201D folder. Paste the mod there without extracting it.",
+      "isFeatured": false
+    }
+  ]
 }
