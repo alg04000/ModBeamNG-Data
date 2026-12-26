@@ -89,6 +89,17 @@
       "dateAdded": "2026-12-26T00:00:00+01:00",
       "description": "Description:\r\nThis mod is specifically for: BeamNG.drive\r\nGame version: 0.39x\r\nMod type: Car mod\r\nQuality: Medium 50%\r\nMod Size: 496.56 MB\r\n\r\nFeatures:\r\n- LPG fuel system with an integrated tank and selector switch\r\n- Refined GT Line steering wheel design\r\n- Multiple headliner finishes, including standard fabric, Alcantara, and black Alcantara\r\n- Driving school-themed exterior livery\r\n- Textured headlight surfaces for improved visual detail\r\n- Additional wheel and hubcap designs\r\n- Authentic 1.5 dCi K9K engine cover\r\n- Enhanced wheel textures\r\n\r\nInstallation Instructions:\r\nDownload the mod and do not extract it. Then open the game and do not click on \u201CLaunch.\u201D Click on \u201CManage User Folder,\u201D then click on \u201COpen User Folder,\u201D then open the \u201CMods\u201D folder. Paste the mod there without extracting it.",
       "isFeatured": false
+    },
+    {
+      "name": "BMW 5 Series (E60-E61)",
+      "creator": "BeamNG.Drive",
+      "imageUrl": "https://raw.githubusercontent.com/alg04000/ModBeamNG-Data/main/images/c8e73132a81f4e2fb92ffeea42d619bc.png",
+      "downloadUrl": "https://modsfire.com/YdXJhXLsyo98AeC",
+      "version": "0.40",
+      "category": "Cars",
+      "dateAdded": "2026-12-26T00:00:00+01:00",
+      "description": "Description:\r\n\r\nA BMW 5 Series E60/E61 mod pack for BeamNG.drive, featuring two versions of the same vehicle mod, each made for a different game release.\r\n\r\n-  0.40.x Version\r\n-  0.41.x Version\r\n\r\nBoth versions are included in the pack. Make sure to use the version compatible with your BeamNG.drive installation.\r\n\r\nFeatures:\r\n\r\n-  Custom-designed driver and passenger models.\r\n-  Custom-designed 3D tires.\r\n-  Detailed 3D model with carefully crafted exterior and interior.\r\n-  Over 135 unique vehicle configurations.\r\n-  Pre-facelift and facelift models.\r\n-  Multiple multimedia system options.\r\n-  Two body styles: Sedan and Touring.\r\n-  Functional radio system.\r\n-  Extensive customization and tuning possibilities.\r\n-  More than 30 different wheel designs.\r\n-  Numerous interactive elements and working triggers.\r\n\r\nInstallation Instructions:\r\nDownload the mod pack, extract it and choose the version that suits your game, then open the game and click on \u201CManage User Folder,\u201D then click on \u201COpen User Folder,\u201D then open the \u201CMods\u201D folder. Paste the mod there without extracting it.",
+      "isFeatured": true
     }
   ]
 }
