@@ -12,17 +12,6 @@
       "dateAdded": "2026-12-26T00:00:00+01:00",
       "description": "",
       "isFeatured": false
-    },
-    {
-      "name": "test featured",
-      "creator": "me featured",
-      "imageUrl": "https://raw.githubusercontent.com/alg04000/ModBeamNG-Data/main/images/b31ae414926d43a895638b6275fd8a5c.png",
-      "downloadUrl": "https://modsfire.com/YdXJhXLsyo98AeC",
-      "version": "0.43",
-      "category": "Cars",
-      "dateAdded": "2026-12-26T00:00:00+01:00",
-      "description": "",
-      "isFeatured": true
     }
   ]
 }
