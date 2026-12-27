@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-26",
+  "lastUpdated": "2026-12-27",
   "mods": [
     {
       "name": "Citroen Saxo",
@@ -110,6 +110,17 @@
       "category": "Cars",
       "dateAdded": "2026-12-26T00:00:00+01:00",
       "description": "Description:\r\n\r\nA BMW 5 Series E60/E61 mod pack for BeamNG.drive, featuring two versions of the same vehicle mod, each made for a different game release.\r\n\r\n-  0.40.x Version\r\n-  0.41.x Version\r\n\r\nBoth versions are included in the pack. Make sure to use the version compatible with your BeamNG.drive installation.\r\n\r\nFeatures:\r\n\r\n-  Custom-designed driver and passenger models.\r\n-  Custom-designed 3D tires.\r\n-  Detailed 3D model with carefully crafted exterior and interior.\r\n-  Over 135 unique vehicle configurations.\r\n-  Pre-facelift and facelift models.\r\n-  Multiple multimedia system options.\r\n-  Two body styles: Sedan and Touring.\r\n-  Functional radio system.\r\n-  Extensive customization and tuning possibilities.\r\n-  More than 30 different wheel designs.\r\n-  Numerous interactive elements and working triggers.\r\n\r\nInstallation Instructions:\r\nDownload the mod pack, extract it and choose the version that suits your game, then open the game and click on \u201CManage User Folder,\u201D then click on \u201COpen User Folder,\u201D then open the \u201CMods\u201D folder. Paste the mod there without extracting it.",
+      "isFeatured": false
+    },
+    {
+      "name": "BMW X4 M (2019) Hight Class V1",
+      "creator": "BeamNG",
+      "imageUrl": "https://raw.githubusercontent.com/alg04000/ModBeamNG-Data/main/images/2caacf2a8eb34810b1134cb1bcb00ca1.png",
+      "downloadUrl": "https://modsfire.com/rUYgQDCn1hef1p1",
+      "version": "0.39",
+      "category": "Cars",
+      "dateAdded": "2026-12-27T00:00:00+01:00",
+      "description": "\u2705 High-quality model;\r\n\u2705 Detailed engine bay;\r\n\u2705 Steering wheel animation;\r\n\u2705 Animated speedometer and tachometer needles;\r\n\u2705 Dashboard backlight;\r\n\u2705 Animated pedals;\r\n\u2705 Mirrors reflect the game world;\r\n\u2705 Interactive triggers inside the cabin;\r\n\u2705 Openable hood and doors;\r\n\u2705 Working lights;\r\n\u2705 Custom wheels;\r\n\u2705 16 configurations.\r\n\r\nThis mod is specifically for: BeamNG.drive.\r\nGame version: 0.38x. \u0026 0.39x\r\nMod type: car mod.\r\n\r\nHow to install the mod:\r\nDownload the mod and do not extract it. Then open the game and do not click on \u201CLaunch.\u201D Click on \u201CManage User Folder,\u201D then click on \u201COpen User Folder,\u201D then open the \u201CMods\u201D folder. Paste the mod there without extracting it.\r\n\r\nAll mod download links are safe, provided in ZIP format, and free of malware. The files are hosted on ModsFire servers.",
       "isFeatured": false
     }
   ]
